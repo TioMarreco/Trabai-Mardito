@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>ParelhasDex - Professor</title>
+  <link rel="stylesheet" href="professor.css" />
+</head>
+<body>
+  <header>
+    <h1>ParelhasDex</h1>
+  </header>
+
+  <main>
+    <h2>Painel do Professor</h2>
+
+    <section class="filtros">
+      <input type="text" id="buscaNome" placeholder="Buscar por nome..." />
+      <select id="filtroTipo">
+        <option value="">Todos os tipos</option>
+      </select>
+    </section>
+
+    <section class="cadastro">
+      <h3>Cadastro de Pokémon</h3>
+      <input type="number" id="numero" placeholder="Número" />
+      <input type="text" id="nome" placeholder="Nome do Pokémon" />
+      <select id="tipo1"></select>
+      <select id="tipo2"></select>
+      <button onclick="adicionarPokemon()">Cadastrar</button>
+    </section>
+
+    <div id="resultado" class="lista"></div>
+  </main>
+
+  <script src="professor.js"></script>
+</body>
+</html>
